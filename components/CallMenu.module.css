@@ -1,0 +1,54 @@
+.call {
+  position: relative;
+}
+
+.call summary {
+  list-style: none;
+  cursor: pointer;
+}
+.call summary::-webkit-details-marker {
+  display: none;
+}
+
+.plain {
+  display: flex;
+  align-items: center;
+  height: var(--menu-nav);
+  padding-inline: 14px 4px;
+  color: var(--gold);
+}
+
+.numbers {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 5;
+  width: max-content;
+  min-width: 250px;
+  padding: 6px;
+  border: 1px solid rgb(216 178 119 / 0.35);
+  border-radius: 3px;
+  background: #161d15;
+}
+
+.plain + .numbers {
+  top: 100%;
+}
+
+.numbers a {
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 12px 14px;
+  text-decoration: none;
+}
+
+.numbers a:hover {
+  background: rgb(236 232 218 / 0.08);
+}
+
+.numbers b {
+  font-weight: 400;
+  color: var(--gold);
+  white-space: nowrap;
+}

@@ -1,0 +1,35 @@
+.offer {
+  padding-top: 28px;
+  color: var(--gold);
+  font-size: 1.25rem;
+}
+
+.drinks {
+  padding-block: 44px 56px;
+  scroll-margin-top: calc(var(--menu-nav) - 16px);
+}
+
+.drinks ul {
+  margin-top: 10px;
+}
+
+.drinks li {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .drinks {
+    padding-block: 24px 120px;
+  }
+  .drinks ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 18px;
+  }
+}

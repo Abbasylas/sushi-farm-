@@ -1,0 +1,45 @@
+{
+  "name": "Sushi Farm",
+  "tagline": "Where Sushi Meets Science",
+  "timezone": "Asia/Beirut",
+  "capturedOn": "2026-12-23",
+  "branches": [
+    {
+      "id": "hamra",
+      "name": "Hamra",
+      "phoneDisplay": "81 198 050",
+      "phoneE164": "+96181198050",
+      "opens": "13:00",
+      "closes": "23:45",
+      "mapsUrl": null,
+      "areaMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hamra%2C+Beirut%2C+Lebanon"
+    },
+    {
+      "id": "antelias",
+      "name": "Antelias",
+      "phoneDisplay": "71 431 534",
+      "phoneE164": "+96171431534",
+      "opens": "13:00",
+      "closes": "23:45",
+      "mapsUrl": null,
+      "areaMapsUrl": "https://www.google.com/maps/search/?api=1&query=Antelias%2C+Lebanon"
+    },
+    {
+      "id": "dekwaneh",
+      "name": "Dekwaneh",
+      "phoneDisplay": "81 198 050",
+      "phoneE164": "+96181198050",
+      "opens": "13:00",
+      "closes": "23:45",
+      "mapsUrl": null,
+      "areaMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dekwaneh%2C+Lebanon"
+    }
+  ],
+  "whatsapp": "https://wa.me/96181198007",
+  "links": {
+    "instagram": "https://www.instagram.com/sushifarm.lb",
+    "facebook": "https://www.facebook.com/share/1CAT53kXZa/",
+    "tiktok": "https://www.tiktok.com/@sushifarm.lb",
+    "currentMenu": "https://rest.thrubits.com/restaurant/sushi-farm"
+  }
+}

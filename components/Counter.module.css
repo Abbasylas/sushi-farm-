@@ -1,0 +1,148 @@
+.counter {
+  /* Tray width on phones: never more than about two fifths of the screen's height. */
+  --tray: min(100vw - 28px, 450px, 54svh);
+  --stage: calc(var(--tray) * 0.697 + 54px);
+}
+
+.stage {
+  position: sticky;
+  top: var(--menu-nav);
+  z-index: 5;
+  height: var(--stage);
+  margin-inline: calc(var(--edge) * -1);
+  padding-top: 12px;
+  background: var(--night);
+}
+
+/* The list slips under the tray instead of being cut by it. */
+.stage::after {
+  content: '';
+  position: absolute;
+  inset: 100% 0 auto;
+  height: 22px;
+  background: linear-gradient(var(--night), transparent);
+  pointer-events: none;
+}
+
+.tray {
+  width: var(--tray);
+  margin-inline: auto;
+}
+
+.dish {
+  opacity: 0;
+  transition: opacity 420ms ease-out;
+}
+
+.dish[data-on] {
+  opacity: 1;
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  color: var(--sage);
+}
+
+.list section {
+  padding-top: 28px;
+  scroll-margin-top: calc(var(--menu-nav) + var(--stage));
+}
+
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 14px;
+  padding-bottom: 8px;
+}
+
+.title p,
+.about {
+  color: var(--sage);
+}
+
+.list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 20px;
+  padding-block: 8px 14px;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+  scroll-margin-top: calc(var(--menu-nav) + var(--stage) + 8px);
+}
+
+.list h4,
+.list :global(.price) {
+  font-size: 1.25rem;
+}
+
+.list button {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: color 240ms;
+}
+
+.list li :global(.price) {
+  align-self: center;
+  transition: color 240ms;
+}
+
+.list li[data-on] button,
+.list li[data-on] :global(.price) {
+  color: var(--gold);
+}
+
+.about {
+  grid-column: 1 / -1;
+}
+
+/* The name's touch target is tall; the first line under it moves up to meet the word. */
+:global(.price) + .about {
+  margin-top: -5px;
+}
+
+@media (min-width: 900px) {
+  .counter {
+    --tray: min(100%, (100svh - var(--menu-nav) - 150px) * 1.435);
+    display: grid;
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+    gap: clamp(48px, 6vw, 88px);
+    align-items: start;
+  }
+  .stage {
+    display: flex;
+    align-items: center;
+    height: calc(100svh - var(--menu-nav));
+    margin-inline: 0;
+    padding-block: 0 40px;
+  }
+  .stage::after {
+    content: none;
+  }
+  .list {
+    padding-block: 12svh 24svh;
+  }
+  .list section {
+    padding-top: 56px;
+    scroll-margin-top: calc(var(--menu-nav) - 12px);
+  }
+  .list section:first-child {
+    padding-top: 0;
+    scroll-margin-top: calc(var(--menu-nav) + 44px);
+  }
+  .list li {
+    scroll-margin-top: calc(var(--menu-nav) + 24px);
+  }
+}

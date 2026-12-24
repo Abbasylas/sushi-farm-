@@ -1,0 +1,37 @@
+.inner {
+  display: grid;
+  gap: 16px;
+  padding-block: 32px 40px;
+  border-top: 1px solid var(--line);
+}
+
+.logo {
+  width: 150px;
+}
+
+.inner ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+.inner a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.inner p {
+  color: var(--sage);
+}
+
+@media (min-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding-block: 44px 52px;
+  }
+  .logo {
+    grid-row: span 2;
+  }
+}

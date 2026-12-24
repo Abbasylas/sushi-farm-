@@ -1,0 +1,41 @@
+.header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 20;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--header);
+}
+
+.home {
+  margin-right: auto;
+  padding-block: 12px;
+}
+
+.logo {
+  width: auto;
+  height: 22px;
+}
+
+.link {
+  display: none;
+  padding: 10px 14px;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 700px) {
+  .logo {
+    height: 27px;
+  }
+  .link {
+    display: block;
+  }
+}

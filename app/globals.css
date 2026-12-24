@@ -1,0 +1,165 @@
+:root {
+  /* Taken from the scene: night water, wet rice, field mist, and the gold line on the tray. */
+  --night: #0d120d;
+  --rice: #ece8da;
+  --sage: #a9b3a0;
+  --gold: #dcb67b;
+  --salmon: #eb972e;
+  --line: rgb(236 232 218 / 0.13);
+
+  --header: 68px;
+  --menu-nav: 50px;
+  --gutter: 18px;
+  /* Distance from the viewport edge to the content column. */
+  --edge: max(var(--gutter), (100vw - 1120px) / 2);
+}
+
+@media (min-width: 700px) {
+  :root {
+    --header: 92px;
+    --menu-nav: 60px;
+    --gutter: 32px;
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --edge: calc((100vw - 1400px) / 2);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background: var(--night);
+  color: var(--rice);
+  font:
+    400 1.0625rem/1.5 var(--font),
+    serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(2rem, 1.7rem + 1.3vw, 2.875rem);
+}
+
+h3 {
+  font-size: clamp(1.75rem, 1.6rem + 0.6vw, 2.125rem);
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--night);
+}
+
+.wrap {
+  width: 100%;
+  padding-inline: var(--edge);
+}
+
+.price {
+  font-variant-numeric: tabular-nums;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 22px;
+  border: 1px solid var(--rice);
+  border-radius: 3px;
+  background: var(--rice);
+  color: var(--night);
+  line-height: 1.25;
+  text-decoration: none;
+  transition:
+    background-color 200ms,
+    border-color 200ms,
+    color 200ms;
+}
+
+.button:hover {
+  border-color: var(--gold);
+  background: var(--gold);
+}
+
+.button.outline {
+  border-color: rgb(236 232 218 / 0.55);
+  background: transparent;
+  color: var(--rice);
+}
+
+.button.outline:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip {
+  position: absolute;
+  left: 8px;
+  top: -80px;
+  z-index: 30;
+}
+
+.skip:focus {
+  top: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

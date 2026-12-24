@@ -1,0 +1,492 @@
+{
+  "source": "https://rest.thrubits.com/restaurant/sushi-farm",
+  "capturedOn": "2026-12-23",
+  "currency": "USD",
+  "sections": [
+    {
+      "id": "sets",
+      "title": "Sets",
+      "items": [
+        {
+          "id": "crab-set-20",
+          "name": "Crab set",
+          "portion": "20 pcs",
+          "priceUsd": 13,
+          "description": "Crunchy crazy 5, Crazy avocado 5, Crispy kani 5, Hosomaki crab 4, Nigiri crab 1"
+        },
+        {
+          "id": "set-20",
+          "name": "Set menu 20",
+          "portion": "20 pcs",
+          "priceUsd": 20,
+          "description": "Crunchy crazy 5, Crazy avocado 5, Salmon maki 5, Shrimpy 5"
+        },
+        {
+          "id": "set-30",
+          "name": "Set menu 30",
+          "portion": "30 pcs",
+          "priceUsd": 30,
+          "description": "Crunchy crazy 5, Crazy avocado 5, Salmon maki 5, Shrimpy 5, Sweet salmon maki 5, Tuna maki 5"
+        },
+        {
+          "id": "set-40",
+          "name": "Set menu 40",
+          "portion": "40 pcs",
+          "priceUsd": 40,
+          "description": "Crunchy crazy 5, Crazy avocado 5, Salmon maki 5, Shrimpy 5, Sweet salmon maki 10, Tuna maki 5, Hosomaki butter fish 4, Shrimp nigiri 1"
+        },
+        {
+          "id": "set-48",
+          "name": "Set menu 48",
+          "portion": "48 pcs",
+          "priceUsd": 48,
+          "description": "Crunchy crazy 5, Crazy avocado 5, Salmon maki 5, Shrimpy 5, Sweet salmon maki 5, Tuna maki 5, Mix butter maki 5, Kani maki 5, Shrimp nigiri 2, Tuna nigiri 2, Sashimi salmon 2, Sashimi butter fish 2"
+        },
+        {
+          "id": "salmon-lovers-20",
+          "name": "Salmon lovers",
+          "portion": "20 pcs",
+          "priceUsd": 30,
+          "description": "Salmon maki 5, Crispy salmon 5, Salmon avocado 5, Salmon nigiri 2, Sashimi salmon 3"
+        }
+      ]
+    },
+    {
+      "id": "appetizers",
+      "title": "Appetizers",
+      "items": [
+        {
+          "id": "edamame",
+          "name": "Edamame",
+          "portion": null,
+          "priceUsd": 5,
+          "description": "160 g edamame served with soy dip"
+        },
+        {
+          "id": "spring-rolls",
+          "name": "Vegetable spring rolls",
+          "portion": "3 pcs",
+          "priceUsd": 5,
+          "description": "White cabbage, carrots, bamboo shoot, varmitutsi, togarashi"
+        },
+        {
+          "id": "shrimp-tempura",
+          "name": "Shrimp tempura",
+          "portion": "3 pcs",
+          "priceUsd": 7,
+          "description": "3 sticks with sweet chilli dip on the side"
+        },
+        {
+          "id": "shrimp-dynamite",
+          "name": "Shrimp dynamite",
+          "portion": null,
+          "priceUsd": 7,
+          "description": "200 g of spicy shrimp dynamite"
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "items": [
+        {
+          "id": "crab-salad",
+          "name": "Crab",
+          "portion": null,
+          "priceUsd": 5,
+          "description": "Crab sticks, carrots, cucumber and crab sauce"
+        },
+        {
+          "id": "destiny-salad",
+          "name": "Destiny salad",
+          "portion": null,
+          "priceUsd": 8,
+          "description": "Crab sticks, shrimp, carrots, cucumber and crab sauce"
+        },
+        {
+          "id": "spicy-salmon-salad",
+          "name": "Spicy salmon",
+          "portion": null,
+          "priceUsd": 16,
+          "description": "Salmon, spicy sauce"
+        }
+      ]
+    },
+    {
+      "id": "sashimi",
+      "title": "Sashimi",
+      "items": [
+        {
+          "id": "sashimi-salmon",
+          "name": "Salmon",
+          "portion": "3 pcs",
+          "priceUsd": 5,
+          "description": null
+        },
+        {
+          "id": "sashimi-shrimp",
+          "name": "Shrimp",
+          "portion": "3 pcs",
+          "priceUsd": 5,
+          "description": null
+        },
+        {
+          "id": "sashimi-tuna",
+          "name": "Tuna",
+          "portion": "3 pcs",
+          "priceUsd": 5,
+          "description": null
+        },
+        {
+          "id": "sashimi-unagi",
+          "name": "Unagi",
+          "portion": "3 pcs",
+          "priceUsd": 5,
+          "description": null
+        },
+        {
+          "id": "sashimi-butter-fish",
+          "name": "Butter fish",
+          "portion": "3 pcs",
+          "priceUsd": 5,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "nigiri",
+      "title": "Nigiri",
+      "items": [
+        {
+          "id": "nigiri-crab",
+          "name": "Crab",
+          "portion": "2 pcs",
+          "priceUsd": 2,
+          "description": null
+        },
+        {
+          "id": "nigiri-salmon",
+          "name": "Salmon",
+          "portion": "2 pcs",
+          "priceUsd": 3,
+          "description": null
+        },
+        {
+          "id": "nigiri-shrimp",
+          "name": "Shrimp",
+          "portion": "2 pcs",
+          "priceUsd": 3,
+          "description": null
+        },
+        {
+          "id": "nigiri-tuna",
+          "name": "Tuna",
+          "portion": "2 pcs",
+          "priceUsd": 3,
+          "description": null
+        },
+        {
+          "id": "nigiri-unagi",
+          "name": "Unagi",
+          "portion": "2 pcs",
+          "priceUsd": 3,
+          "description": null
+        },
+        {
+          "id": "nigiri-butter-fish",
+          "name": "Butter fish",
+          "portion": "2 pcs",
+          "priceUsd": 3,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "hosomaki",
+      "title": "Hosomaki",
+      "items": [
+        {
+          "id": "hosomaki-crab",
+          "name": "Crab",
+          "portion": "4 pcs",
+          "priceUsd": 2,
+          "description": null
+        },
+        {
+          "id": "hosomaki-salmon",
+          "name": "Salmon",
+          "portion": "4 pcs",
+          "priceUsd": 2.5,
+          "description": null
+        },
+        {
+          "id": "hosomaki-shrimp",
+          "name": "Shrimp",
+          "portion": "4 pcs",
+          "priceUsd": 2.5,
+          "description": null
+        },
+        {
+          "id": "hosomaki-tuna",
+          "name": "Tuna",
+          "portion": "4 pcs",
+          "priceUsd": 2.5,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "uramaki",
+      "title": "Uramaki",
+      "items": [
+        {
+          "id": "crunchy-crazy",
+          "name": "Crunchy crazy",
+          "portion": "4 pcs",
+          "priceUsd": 3,
+          "description": "Crispy, crab, mayo"
+        },
+        {
+          "id": "crispy-kani",
+          "name": "Crispy kani",
+          "portion": "4 pcs",
+          "priceUsd": 3,
+          "description": "Crispy, crab, avocado"
+        },
+        {
+          "id": "sesame-california",
+          "name": "Sesame california",
+          "portion": "4 pcs",
+          "priceUsd": 3,
+          "description": "Crab sticks, cucumber, avocado, sesame"
+        },
+        {
+          "id": "crispy-california",
+          "name": "Crispy california",
+          "portion": "4 pcs",
+          "priceUsd": 3,
+          "description": "Crab sticks, cucumber, avocado, crispy"
+        },
+        {
+          "id": "crazy-avocado",
+          "name": "Crazy avocado",
+          "portion": "4 pcs",
+          "priceUsd": 3,
+          "description": "Crab, avocado"
+        },
+        {
+          "id": "sweet-salmon",
+          "name": "Sweet salmon",
+          "portion": "4 pcs",
+          "priceUsd": 4,
+          "description": "Salmon, crab, mango"
+        },
+        {
+          "id": "mango-tango",
+          "name": "Mango tango",
+          "portion": "4 pcs",
+          "priceUsd": 4,
+          "description": "Mango, crab, avocado"
+        },
+        {
+          "id": "rainbow",
+          "name": "Rainbow",
+          "portion": "4 pcs",
+          "priceUsd": 4,
+          "description": "Mango, crab, avocado, salmon"
+        },
+        {
+          "id": "crispy-salmon",
+          "name": "Crispy salmon",
+          "portion": "4 pcs",
+          "priceUsd": 4,
+          "description": "Salmon, avocado, crispy and salmon sauce"
+        },
+        {
+          "id": "salmon-maki",
+          "name": "Salmon maki",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Salmon, avocado, cheese"
+        },
+        {
+          "id": "salmon-avocado",
+          "name": "Salmon avocado",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Salmon, avocado"
+        },
+        {
+          "id": "naked-flame",
+          "name": "Naked flame",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Salmon, avocado, served without nori"
+        },
+        {
+          "id": "tobiko-style",
+          "name": "Tobiko style",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Crab, tobiko, avocado, cucumber"
+        },
+        {
+          "id": "style-2",
+          "name": "Style 2",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Salmon, crab, tuna, avocado"
+        },
+        {
+          "id": "tuna-maki",
+          "name": "Tuna maki",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Tuna, avocado, crispy"
+        },
+        {
+          "id": "shrimpy",
+          "name": "Shrimpy",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": null
+        },
+        {
+          "id": "octopus-s",
+          "name": "Octopus & S",
+          "portion": "4 pcs",
+          "priceUsd": 6,
+          "description": null
+        },
+        {
+          "id": "mix-butter",
+          "name": "Mix butter",
+          "portion": "4 pcs",
+          "priceUsd": 6,
+          "description": null
+        },
+        {
+          "id": "plane-kiwi",
+          "name": "Plane Kiwi",
+          "portion": "4 pcs",
+          "priceUsd": 6,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "futomaki",
+      "title": "Futomaki",
+      "items": [
+        {
+          "id": "futomaki-classic",
+          "name": "Classic",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Crab, avocado"
+        },
+        {
+          "id": "futomaki-special",
+          "name": "Special",
+          "portion": "4 pcs",
+          "priceUsd": 5,
+          "description": "Salmon skin, avocado, spicy"
+        }
+      ]
+    },
+    {
+      "id": "burrito",
+      "title": "Burrito",
+      "items": [
+        {
+          "id": "burrito-crab",
+          "name": "Crab",
+          "portion": null,
+          "priceUsd": 9,
+          "description": "Crab, mayo, teriyaki, lettuce and spicy"
+        },
+        {
+          "id": "burrito-salmon",
+          "name": "Salmon",
+          "portion": null,
+          "priceUsd": 12,
+          "description": "Salmon, mayo, teriyaki, lettuce and spicy"
+        },
+        {
+          "id": "burrito-mix",
+          "name": "Mix",
+          "portion": null,
+          "priceUsd": 11,
+          "description": "Crab, salmon, mayo, teriyaki, lettuce and spicy"
+        }
+      ]
+    },
+    {
+      "id": "noodles",
+      "title": "Noodles",
+      "items": [
+        {
+          "id": "noodles-veggie",
+          "name": "Veggie",
+          "portion": null,
+          "priceUsd": 7,
+          "description": "Egg noodles, carrots, cabbage"
+        },
+        {
+          "id": "noodles-chicken",
+          "name": "Chicken",
+          "portion": null,
+          "priceUsd": 10,
+          "description": "Egg noodles, carrots, cabbage and chicken"
+        },
+        {
+          "id": "noodles-beef",
+          "name": "Beef",
+          "portion": null,
+          "priceUsd": 10,
+          "description": "Egg noodles, carrots, cabbage and beef"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "items": [
+        {
+          "id": "mochi",
+          "name": "Mochi",
+          "portion": "4 pcs",
+          "priceUsd": 10,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks",
+      "items": [
+        {
+          "id": "water-small",
+          "name": "Water, small",
+          "portion": null,
+          "priceUsd": 1,
+          "description": null
+        },
+        {
+          "id": "soft-drink",
+          "name": "Soft drink",
+          "portion": null,
+          "priceUsd": 1,
+          "description": null
+        },
+        {
+          "id": "perrier",
+          "name": "Perrier",
+          "portion": null,
+          "priceUsd": 1,
+          "description": null
+        }
+      ]
+    }
+  ]
+}

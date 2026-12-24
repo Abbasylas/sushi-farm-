@@ -1,0 +1,62 @@
+.branches {
+  position: relative;
+  overflow: clip;
+}
+
+.scene {
+  position: relative;
+  height: clamp(280px, 45vw, 820px);
+}
+
+.scene img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 82% 50%;
+}
+
+/* Rises out of the dark of the menu, sinks into the dark of the water. */
+.scene::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--night), transparent 26%, transparent 58%, var(--night));
+}
+
+.text {
+  position: relative;
+  padding-bottom: 64px;
+}
+
+.text ul {
+  display: grid;
+  gap: 40px;
+  margin-top: 28px;
+}
+
+.text li p {
+  margin-top: 6px;
+  color: var(--sage);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+@media (min-width: 900px) {
+  .scene::after {
+    background: linear-gradient(var(--night), transparent 30%, transparent 46%, var(--night) 94%);
+  }
+  .text {
+    margin-top: -9vw;
+    padding-bottom: 104px;
+  }
+  .text ul {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 40px;
+  }
+}

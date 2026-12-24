@@ -1,0 +1,53 @@
+.sets {
+  padding-block: 48px 40px;
+  scroll-margin-top: var(--menu-nav);
+  /* Chopsticks may cross the margin, never the edge of the screen. */
+  overflow-x: clip;
+}
+
+.sets ul {
+  display: grid;
+  gap: 60px;
+  margin-top: 26px;
+}
+
+.label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 20px;
+  margin-top: 46px;
+  padding-inline: 6px;
+}
+
+.label h4,
+.label :global(.price) {
+  font-size: 1.375rem;
+}
+
+.count,
+.about {
+  grid-column: 1 / -1;
+  max-width: 52ch;
+  color: var(--sage);
+}
+
+@media (min-width: 760px) {
+  .sets {
+    padding-block: 88px 96px;
+  }
+  .sets ul {
+    grid-template-columns: 1fr 1fr;
+    gap: 72px clamp(36px, 5vw, 60px);
+    margin-top: 40px;
+  }
+  /* The second column hangs lower, so the trays read as laid out, not tabled. */
+  .sets li:nth-child(even) {
+    translate: 0 96px;
+  }
+  .sets ul {
+    padding-bottom: 96px;
+  }
+  .label {
+    margin-top: 58px;
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "offers": [
+    {
+      "title": "50 pcs + 2 crab salads",
+      "priceUsd": 21,
+      "posted": "2026-12-10 and 2026-12-11",
+      "source": "https://www.instagram.com/p/DgzoYSSgtAp/",
+      "publish": false
+    },
+    {
+      "title": "Mix platter 25 pcs",
+      "priceUsd": 20,
+      "posted": "2026-12-08",
+      "source": "https://www.instagram.com/p/DgrvTO8Bi0M/",
+      "publish": false
+    },
+    {
+      "title": "Mix platter 50 pcs",
+      "priceUsd": 39,
+      "posted": "2026-12-08",
+      "source": "https://www.instagram.com/p/DgrvTO8Bi0M/",
+      "publish": false
+    },
+    {
+      "title": "Mix platter 100 pcs",
+      "priceUsd": 77,
+      "posted": "2026-12-08",
+      "source": "https://www.instagram.com/p/DgrvTO8Bi0M/",
+      "publish": false
+    },
+    {
+      "title": "The Mighty Deal",
+      "priceUsd": null,
+      "posted": "2026-12-11",
+      "source": "https://www.instagram.com/p/Dg0JzYogcg8/",
+      "publish": false
+    },
+    {
+      "title": "Super Magic Deal",
+      "priceUsd": null,
+      "posted": "2026-12-04 and 2026-12-09",
+      "source": "https://www.instagram.com/p/Dgu97uwIefk/",
+      "publish": false
+    },
+    {
+      "title": "Super Deal: crab $21, mix $26",
+      "priceUsd": null,
+      "posted": "2026-11-03",
+      "source": "https://www.instagram.com/p/DfSGkG4ORmE/",
+      "publish": false
+    }
+  ]
+}
