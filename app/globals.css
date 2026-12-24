@@ -45,8 +45,8 @@ body {
   background: var(--night);
   color: var(--rice);
   font:
-    400 1.0625rem/1.5 var(--font),
-    serif;
+    400 1.125rem/1.5 var(--font-text),
+    sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -57,6 +57,12 @@ h4 {
   font-weight: 400;
   line-height: 1.25;
   text-wrap: balance;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading), sans-serif;
 }
 
 h2 {
@@ -98,10 +104,6 @@ a {
 .wrap {
   width: 100%;
   padding-inline: var(--edge);
-}
-
-.price {
-  font-variant-numeric: tabular-nums;
 }
 
 .button {

@@ -41,7 +41,7 @@ Sushi starts as rice, and rice grows in still water. So the farm is a rice field
 - **The opening** is daybreak: the field is there first, then the light. One drop falls as it ends, and touching the water sends out ripples (`lib/water.ts`).
 - **The trays** are lacquer, black outside and red within, with chopsticks. Each set has its own. The other dishes share one, which serves whichever dish the reader reaches, points at, tabs to or taps (`components/Counter.tsx`).
 - **Colour** comes from the scene: night water, wet rice, field mist, and the gold line on the tray.
-- **Type** is one family, Kaisei Opti, at modest sizes.
+- **Type** is two faces. Headings are Federo, redrawn from a German sans of 1909 that still shows the pen. Dishes, prices and buttons are Jost, an open version of Futura, the family many restaurants and sushi chains use.
 
 Nothing moves for people who ask for reduced motion.
 
@@ -61,4 +61,4 @@ The status line and structured data assume the same hours every day of the week.
 
 Every build ends with a check that all names, prices and descriptions on the page match `menu.json`. If one differs, the build fails.
 
-The font is under the SIL Open Font License (see `fonts/`).
+Both fonts are under the SIL Open Font License (see `fonts/`).

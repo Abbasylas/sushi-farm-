@@ -3,14 +3,9 @@ import localFont from 'next/font/local';
 import { site } from '@/lib/site';
 import './globals.css';
 
-const font = localFont({
-  src: [
-    { path: '../fonts/kaisei-opti-latin-400-normal.woff2', weight: '400' },
-    { path: '../fonts/kaisei-opti-latin-500-normal.woff2', weight: '500' },
-  ],
-  variable: '--font',
-  display: 'swap',
-});
+/** Headings only. Everything a guest reads to order is in the second face. */
+const heading = localFont({ src: '../fonts/federo-latin-400-normal.woff2', weight: '400', variable: '--font-heading', display: 'swap' });
+const text = localFont({ src: '../fonts/jost-latin-400-normal.woff2', weight: '400', variable: '--font-text', display: 'swap' });
 
 const name = 'Sushi Farm menu, prices and branches in Lebanon';
 const description = 'The full Sushi Farm menu with prices, opening hours, and how to call or find us in Hamra, Antelias and Dekwaneh.';
@@ -42,7 +37,7 @@ export const viewport: Viewport = { themeColor: '#0d120d' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={font.variable}>
+    <html lang="en" className={`${heading.variable} ${text.variable}`}>
       <body>{children}</body>
     </html>
   );
