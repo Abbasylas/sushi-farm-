@@ -11,7 +11,10 @@ export function Menu() {
       <h2 id="menu-title" className="hidden">
         Menu
       </h2>
-      <MenuNav links={[sets, ...carte, drinks].map(({ id, title }) => ({ id, title }))} phones={phones} />
+      <MenuNav
+        links={[...[sets, ...carte, drinks].map(({ id, title }) => ({ id, title })), { id: 'branches', title: 'Branches' }]}
+        phones={phones}
+      />
       {offers.map((offer) => (
         <p key={offer.title} className={`${styles.offer} wrap`}>
           {offer.title}

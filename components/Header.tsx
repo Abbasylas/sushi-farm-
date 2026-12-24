@@ -10,7 +10,7 @@ export function Header() {
         <a href="#top" className={styles.home}>
           <Logo className={styles.logo} />
         </a>
-        <a href="#menu" className={styles.link}>
+        <a href="#menu" className={`${styles.link} ${styles.wide}`}>
           Menu
         </a>
         <a href="#branches" className={styles.link}>
